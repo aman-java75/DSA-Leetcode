@@ -15,6 +15,7 @@ class Solution {
         ListNode prev = null;
 
         for(int i=1;i<=n;i++){
+            if(fast==null) return head;
             fast = fast.next;
         }
 
